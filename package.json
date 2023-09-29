@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "node generateEmojisJson.js"
+    "build": "node generateEmojisData.js"
   },
   "author": "",
   "license": "ISC",
