@@ -32,10 +32,11 @@ const groupConversion = {
     skin_tones: null
 };
 
+const SUPPORTED_VERSION = 14;
 const emojis = _.sortBy(
     JSON.parse(JSON.stringify(pretty).toLowerCase()),
     'sort_order'
-);
+).filter(x => parseFloat(x.added_in) <= SUPPORTED_VERSION);
 
 const cleanEmoji = emoji => {
     emoji.short_names = emoji.short_names || [];
