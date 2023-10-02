@@ -32,7 +32,7 @@ const groupConversion = {
     skin_tones: null
 };
 
-const SUPPORTED_VERSION = 14;
+const SUPPORTED_VERSION = 14; // version 15.0 hasn't native support on windows
 const emojis = _.sortBy(
     JSON.parse(JSON.stringify(pretty).toLowerCase()),
     'sort_order'
