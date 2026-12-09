@@ -20,6 +20,6 @@
         "access": "public"
     },
     "dependencies": {
-        "emoji-datasource": "15.0.1"
+        "emoji-datasource": "16.0.0"
     }
 }
